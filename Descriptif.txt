@@ -1,0 +1,16 @@
+Description des fonctionnalites :
+    Le programme permet d'affecter des entiers a des variables (a-z) et de calculer des expressions mathematiques respectant la priorite des operations grace aux parentheses.
+    Il detecte les erreurs de syntaxe, les divisions par zero et l'utilisation de variables non definies.
+
+Choix techniques et Structures de donnees :
+    Le programme utilise des arbres binaires pour représenter les expressions.
+
+    Les variables sont gérér dans un tableau de 26 entiers.
+
+    Le programme traite les expression caracteres par caracteres. Une pile est utilisé pour le parenthésage. 
+    (il s'agit de la pile du tp1 qui n'est pas en liste chainé)
+
+    Aucune utilisation de std::vector.
+
+Utilisation de std::string malgré la consigne "ne pas utiliser de structures de données prédéfinies dans les différentes bibliothèques logicielles C++."
+

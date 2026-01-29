@@ -1,0 +1,15 @@
+Pour compiler le programme, le projet dispose d'un makefile, utilisez la commande
+    make
+
+pour executer le programme, utilisez le a.out
+    ./a.out
+
+Utilisation :
+    Le logiciel supporte
+    Il faut saisir quelque chose de la forme "variable = expression", totalement parenthésées, composées de nombres entiers, de noms de variables licites (une seul lettre) et des symboles arithmétiques usuels (+, -, *, /, %) ;
+    Exemple : a = ((2*59)+(3-(5*97)))
+
+    Pour quitter le programme, tapez exit
+
+
+
